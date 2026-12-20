@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consensuslens"
+version = "0.1.0"
+description = "Bittensor subnet consensus forensics: validator concentration, vtrust saturation, stale validators, miner reward concentration and Sybil clusters."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+consensuslens = "consensuslens.cli:main"
+
+[tool.setuptools]
+packages = ["consensuslens"]

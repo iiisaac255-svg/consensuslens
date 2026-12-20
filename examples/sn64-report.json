@@ -1,0 +1,469 @@
+{
+ "netuid": 64,
+ "name": "Chutes",
+ "as_of_block": 9763740,
+ "as_of_time": "2026-12-20T12:22:12.000Z",
+ "tempo_blocks": 360,
+ "neurons": 256,
+ "validators": 22,
+ "miners": 234,
+ "active_validators": 13,
+ "vtrust_validators": 13,
+ "incentive_population": 255,
+ "emissions": {
+  "emission_percent": 7.129303469016017,
+  "emissions_per_day_tao": "386.4282984",
+  "incentive_burn_percent": "0",
+  "miner_emissions_per_day_tao": "158.436486822",
+  "owner_emissions_per_day_tao": "69.555324757",
+  "validator_emissions_per_day_tao": "158.436486822"
+ },
+ "validator_concentration": {
+  "hhi": 0.22011582601102986,
+  "effective_validators": 4.543062705313568,
+  "nakamoto_50": 2,
+  "nakamoto_33": 2,
+  "top1_stake_share": 0.2837602387582044,
+  "top5_stake_share": 0.9538944459092032,
+  "dividend_hhi": 0.2225112034163709,
+  "effective_dividend_earners": 4.49415573079601
+ },
+ "cloning_signal": {
+  "identical_vtrust_clusters": [
+   {
+    "vtrust": 0.999985,
+    "uids": [
+     1,
+     6,
+     59,
+     61,
+     71,
+     147,
+     158,
+     220,
+     234,
+     252
+    ],
+    "size": 10,
+    "stake_share": 0.8927753810900934
+   }
+  ],
+  "largest_identical_cluster_stake_share": 0.8927753810900934,
+  "high_vtrust_stake_share": 0.9946721243636876
+ },
+ "validator_freshness": {
+  "stale_stake_share_1_tempo": 0.005327875636312345,
+  "stale_stake_share_5_tempo": 0.005327875636312345,
+  "never_updated_uids": [],
+  "earning_but_stale": []
+ },
+ "miner_incentive": {
+  "gini": 0.9630010242434197,
+  "gini_among_earners": 0.3260900844337187,
+  "earning_miners": 14,
+  "zero_incentive_share": 0.9450980392156862,
+  "top1_share": 0.1444398663187291,
+  "top5_share": 0.5846419142669658,
+  "top10_share": 0.904286651711456,
+  "immune_miners": 0,
+  "deregistration_watchlist_uids": [
+   205,
+   66,
+   129,
+   251,
+   135,
+   240,
+   85,
+   167,
+   108,
+   196,
+   198,
+   136,
+   100,
+   153,
+   189
+  ]
+ },
+ "clusters": {
+  "miner_coldkey": [
+   {
+    "key": "5Evd4GxbBbTWsKPkWDhyfgn8M15UV7eTVAipVipVLPXvAZU8",
+    "uids": [
+     0,
+     50,
+     56,
+     81,
+     102,
+     111,
+     148,
+     160,
+     166,
+     182,
+     199,
+     202,
+     212,
+     218,
+     232,
+     237,
+     238,
+     242
+    ],
+    "size": 18,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5C53wCYowihKwAxwTKd7ZA8hyzBkZJ1Qqa3Ry7v75Ed6eRNP",
+    "uids": [
+     15,
+     80,
+     103,
+     115,
+     214,
+     215,
+     224,
+     233
+    ],
+    "size": 8,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5GbPjdjgjuWNMguxFA1aCnbjdPHntZRJMQ6mngNK4Hy2VkRQ",
+    "uids": [
+     43,
+     90,
+     119,
+     184,
+     188,
+     190,
+     217,
+     219
+    ],
+    "size": 8,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5HYUiGwNfBvLuLkcMckk3E9Sgn7uobz47bE9gECzAocrbvqK",
+    "uids": [
+     2,
+     5,
+     45,
+     78,
+     116,
+     255
+    ],
+    "size": 6,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5Ev2WY28QRF3642vLN5xEckNYH3YtnYV2JLjrLJo3xKjxmrK",
+    "uids": [
+     100,
+     108,
+     136,
+     167,
+     189,
+     201
+    ],
+    "size": 6,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5DoEK2XgyUV22KQDZ1qSep8fmtq4Xqwcm7GLzDxSeyAL1SMP",
+    "uids": [
+     4,
+     69,
+     180,
+     187
+    ],
+    "size": 4,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5CXoWt5yf5BN3auymuZgJbZqGzHrvW8DdDeX4s8BaJJbbf7L",
+    "uids": [
+     26,
+     154,
+     157,
+     200
+    ],
+    "size": 4,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5CRgoZVbj38qszVRYPGTfAqLJzGwoibqa3UZ8Rk5HxfHHqU7",
+    "uids": [
+     20,
+     79,
+     83
+    ],
+    "size": 3,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5HmCuzedx7q1gFLwNQofDC4D2m62SKMuxXTZKvzy1PKRzgTu",
+    "uids": [
+     37,
+     139,
+     186
+    ],
+    "size": 3,
+    "weight": 0.0,
+    "weight_share": 0.0
+   },
+   {
+    "key": "5C5JqcyyuBFDZE8K2bxkyDAf1zpq9d4jWm2gDmcfJSBFZvjR",
+    "uids": [
+     62,
+     143,
+     156
+    ],
+    "size": 3,
+    "weight": 0.0,
+    "weight_share": 0.0
+   }
+  ],
+  "miner_axon_slash24": [],
+  "validator_coldkey": [
+   {
+    "key": "5EnXts8HKLv1o3qhFBGPaoZt1CjMd2g4RtKDpnp3A44xFCGK",
+    "uids": [
+     6,
+     158
+    ],
+    "size": 2,
+    "weight": 14109.531485149,
+    "weight_share": 0.0038596950085914663
+   }
+  ]
+ },
+ "top_validators": [
+  {
+   "uid": 252,
+   "name": "tao.bot",
+   "stake_share": 0.2837602387582044,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.2852063782711528,
+   "updated_blocks_ago": 148
+  },
+  {
+   "uid": 1,
+   "name": "Chutes / SN64 Primary Validator",
+   "stake_share": 0.25792275906782014,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.25963225757228964,
+   "updated_blocks_ago": 96
+  },
+  {
+   "uid": 59,
+   "name": "Owner64",
+   "stake_share": 0.2408894031408116,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.24191653315022507,
+   "updated_blocks_ago": 101
+  },
+  {
+   "uid": 46,
+   "name": "Yuma, a DCG Company",
+   "stake_share": 0.09013682699578451,
+   "vtrust": 0.9998321507591363,
+   "dividends": 0.09065384908827344,
+   "updated_blocks_ago": 88
+  },
+  {
+   "uid": 61,
+   "name": "Kraken",
+   "stake_share": 0.08118521794658261,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.08149843595025559,
+   "updated_blocks_ago": 143
+  },
+  {
+   "uid": 71,
+   "name": "Rizzo (Insured)",
+   "stake_share": 0.012789024443432393,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.012848096437018387,
+   "updated_blocks_ago": 101
+  },
+  {
+   "uid": 225,
+   "name": "Datura",
+   "stake_share": 0.008886158568724484,
+   "vtrust": 0.9999542229343099,
+   "dividends": 0.00891126878767071,
+   "updated_blocks_ago": 140
+  },
+  {
+   "uid": 147,
+   "name": "WildSage Labs (RT21)",
+   "stake_share": 0.005809851273898915,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.005935759517814908,
+   "updated_blocks_ago": 101
+  },
+  {
+   "uid": 234,
+   "name": "1T1B.AI",
+   "stake_share": 0.005247018928975722,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.005264362554360266,
+   "updated_blocks_ago": 139
+  },
+  {
+   "uid": 6,
+   "name": null,
+   "stake_share": 0.0032556062318853385,
+   "vtrust": 0.9999847409781033,
+   "dividends": 0.0032654306858930344,
+   "updated_blocks_ago": 143
+  }
+ ],
+ "health": {
+  "score": 47.6,
+  "grade": "D",
+  "subscores": {
+   "decentralisation": 53.3,
+   "validator_independence": 10.7,
+   "validator_freshness": 99.5,
+   "incentive_spread": 67.4,
+   "miner_participation": 5.5
+  },
+  "weights": {
+   "decentralisation": 0.3,
+   "validator_independence": 0.25,
+   "validator_freshness": 0.15,
+   "incentive_spread": 0.2,
+   "miner_participation": 0.1
+  }
+ },
+ "flags": [
+  {
+   "severity": "high",
+   "code": "validator_oligarchy",
+   "message": "Only 2 validator(s) control over half the stake weight; consensus is effectively decided by them.",
+   "evidence": {
+    "nakamoto_50": 2,
+    "top1_stake_share": 0.2837602387582044
+   }
+  },
+  {
+   "severity": "high",
+   "code": "vtrust_saturation",
+   "message": "Over half the validator stake shares bit-identical vtrust. That can arise from vtrust saturating near its cap, from very stable miner quality, or from stake-weighted-median weight copying; public metagraph data alone cannot distinguish them, which is itself an observability gap (deterministic subnets, where honest validators score identical outputs, converge naturally). Check commit-reveal status and the weight matrix over time before acting.",
+   "evidence": {
+    "stake_share": 0.8927753810900934,
+    "clusters": [
+     {
+      "vtrust": 0.999985,
+      "uids": [
+       1,
+       6,
+       59,
+       61,
+       71,
+       147,
+       158,
+       220,
+       234,
+       252
+      ],
+      "size": 10,
+      "stake_share": 0.8927753810900934
+     }
+    ]
+   }
+  },
+  {
+   "severity": "medium",
+   "code": "incentive_concentration",
+   "message": "Miner incentive Gini is at least 0.90: rewards are captured by a tiny slice of miners, which weakens the incentive to join.",
+   "evidence": {
+    "gini": 0.9630010242434197,
+    "top5_share": 0.5846419142669658
+   }
+  },
+  {
+   "severity": "medium",
+   "code": "coldkey_cluster",
+   "message": "One coldkey operates many miner UIDs (or captures a large incentive share). Legitimate for a fleet operator, a Sybil risk if the subnet assumes independent miners.",
+   "evidence": {
+    "clusters": [
+     {
+      "key": "5Evd4GxbBbTWsKPkWDhyfgn8M15UV7eTVAipVipVLPXvAZU8",
+      "uids": [
+       0,
+       50,
+       56,
+       81,
+       102,
+       111,
+       148,
+       160,
+       166,
+       182,
+       199,
+       202,
+       212,
+       218,
+       232,
+       237,
+       238,
+       242
+      ],
+      "size": 18,
+      "weight": 0.0,
+      "weight_share": 0.0
+     },
+     {
+      "key": "5C53wCYowihKwAxwTKd7ZA8hyzBkZJ1Qqa3Ry7v75Ed6eRNP",
+      "uids": [
+       15,
+       80,
+       103,
+       115,
+       214,
+       215,
+       224,
+       233
+      ],
+      "size": 8,
+      "weight": 0.0,
+      "weight_share": 0.0
+     },
+     {
+      "key": "5GbPjdjgjuWNMguxFA1aCnbjdPHntZRJMQ6mngNK4Hy2VkRQ",
+      "uids": [
+       43,
+       90,
+       119,
+       184,
+       188,
+       190,
+       217,
+       219
+      ],
+      "size": 8,
+      "weight": 0.0,
+      "weight_share": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "severity": "low",
+   "code": "dead_capacity",
+   "message": "At least 80% of miner UIDs earn zero incentive; slots are occupied by dead or uncompetitive miners.",
+   "evidence": {
+    "zero_incentive_share": 0.9450980392156862
+   }
+  }
+ ]
+}
